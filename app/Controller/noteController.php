@@ -1,6 +1,8 @@
 <?php
 
 require_once dirname(__DIR__)."/core/router.php";
+require_once dirname(__DIR__)."/model.php/modelAnnee.php";
+require_once dirname(__DIR__)."/model.php/modelNote.php";
 
 class NoteController
 {
